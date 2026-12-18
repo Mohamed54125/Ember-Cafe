@@ -1,0 +1,32 @@
+/* by amr  */
+
+.about {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.about img {
+    width: 50%;
+    border-radius: 15px;
+}
+
+.about h2 {
+    font-size: 32px;
+    color: var(--main);
+    margin-bottom: 15px;
+}
+
+.about p {
+    margin-bottom: 12px;
+}
+
+@media (max-width: 700px) {
+    .about {
+        flex-direction: column;
+    }
+
+    .about img {
+        width: 100%;
+    }
+}
