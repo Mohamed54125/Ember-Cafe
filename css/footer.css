@@ -1,0 +1,72 @@
+/* by habiba*/
+
+.footer {
+    background: var(--dark);
+    color: #fff;
+    padding: 50px 20px 20px;
+}
+
+.footer-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.footer h3 {
+    margin-bottom: 12px;
+    color: #f0c297;
+}
+
+.footer a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    margin-bottom: 8px;
+}
+
+.footer a:hover {
+    color: #f0c297;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 35px;
+    padding-top: 18px;
+    border-top: 1px solid #5d4037;
+}
+
+.top-btn {
+    display: none;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: var(--main);
+    color: #fff;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Footer logo: flame icon next to the name */
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
