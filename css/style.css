@@ -1,0 +1,79 @@
+/* by mohamed mondy */
+
+:root {
+    --main: #8b5e3c;
+    --accent: #d9a066;
+    --dark: #3e2723;
+    --light: #fff8f0;
+    --text: #333333;
+    --card: #fff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    background: var(--light);
+    line-height: 1.6;
+}
+
+body.dark {
+    --main: #d9a066;
+    --light: #1f1712;
+    --text: #f3e5d8;
+    --card: #2b2019;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 70px 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
+    color: var(--main);
+}
+
+.btn {
+    display: inline-block;
+    background: var(--main);
+    color: #fff;
+    font-weight: bold;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 25px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    opacity: .85;
+}
+
+@media (max-width: 700px) {
+    .section {
+        padding: 50px 15px;
+    }
+
+    .section-title {
+        font-size: 26px;
+    }
+}
