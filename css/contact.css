@@ -1,0 +1,36 @@
+/* by tagreed */
+
+.contact-form {
+    max-width: 600px;
+    margin: auto;
+    background: var(--card);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, .08);
+}
+
+.contact-form label {
+    display: block;
+    margin: 14px 0 6px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+}
+
+.contact-form .btn {
+    margin-top: 18px;
+    width: 100%;
+}
+
+.form-message {
+    margin-top: 14px;
+    text-align: center;
+    font-weight: bold;
+}
